@@ -1,0 +1,9 @@
+# Exclude large data files
+/data/
+
+
+
+# Exclude R session files
+.Rhistory
+.RData
+.Rproj.user/
